@@ -32,6 +32,7 @@ PAGE_IDS = {
     "30th-152": "mew-152",
     "me05-116": "mega-darkrai-116",
     "me05-115": "mega-lugulabre-115",
+    "me06-111": "groudon-111",
 }
 # carte de la vitrine -> (set du Pokédex, numéro n de la carte dans ce set)
 POKEDEX_SLOTS = {
@@ -50,7 +51,7 @@ AVG7_PREFIX = "Cardmarket, moyenne 7 jours"
 
 
 def card_id(row):
-    set_code = {"30th": "30th", "Pitch Black": "me05"}.get(row["mot_set"], row["mot_set"])
+    set_code = {"30th": "30th", "Pitch Black": "me05", "Delta Reign": "me06"}.get(row["mot_set"], row["mot_set"])
     return f"{set_code}-{row['numero']}"
 
 

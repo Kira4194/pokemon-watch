@@ -36,7 +36,7 @@ FX_URLS = [
     "https://api.exchangerate-api.com/v4/latest/USD",
 ]
 # Mot du set dans cards.csv -> code du set (sert d'identifiant de carte, ex. 30th-154)
-SET_CODES = {"30th": "30th", "Pitch Black": "me05"}
+SET_CODES = {"30th": "30th", "Pitch Black": "me05", "Delta Reign": "me06"}
 
 API_KEY = os.environ.get("POKEMONTCG_API_KEY", "")
 PPT_URL = "https://www.pokemonpricetracker.com/api/v2/cards"
