@@ -1,43 +1,49 @@
 {
   "summary": {
     "30th-154": {
-      "Cardmarket moyenne 7 j": 59.79,
-      "Cardmarket tendance": 58.61,
-      "Cardmarket moyenne 30 j": 59.23
+      "Cardmarket moyenne 7 j": 57.54,
+      "Cardmarket tendance": 57.35,
+      "Cardmarket moyenne 30 j": 58.36
     },
     "30th-158": {
-      "TCGplayer holofoil (converti)": 31.5889767,
-      "Cardmarket moyenne 7 j": 30.59,
-      "Cardmarket tendance": 28.86,
-      "Cardmarket moyenne 30 j": 32.05
+      "TCGplayer holofoil (converti)": 27.7372887,
+      "Cardmarket moyenne 7 j": 31.12,
+      "Cardmarket tendance": 30.54,
+      "Cardmarket moyenne 30 j": 30.96
     },
     "30th-153": {
-      "TCGplayer holofoil (converti)": 32.3720222,
-      "Cardmarket moyenne 7 j": 29.13,
-      "Cardmarket tendance": 28.85,
-      "Cardmarket moyenne 30 j": 28.6
+      "TCGplayer holofoil (converti)": 28.8303378,
+      "Cardmarket moyenne 7 j": 30.59,
+      "Cardmarket tendance": 31.05,
+      "Cardmarket moyenne 30 j": 28.8
     },
     "30th-152": {
-      "Cardmarket moyenne 7 j": 74.27,
-      "Cardmarket tendance": 70.5,
-      "Cardmarket moyenne 30 j": 74.78
+      "Cardmarket moyenne 7 j": 76.97,
+      "Cardmarket tendance": 76.73,
+      "Cardmarket moyenne 30 j": 74.09
     },
     "me05-116": {
-      "TCGplayer holofoil (converti)": 130.6488386,
-      "Cardmarket moyenne 7 j": 171.7,
-      "Cardmarket tendance": 162.79,
-      "Cardmarket moyenne 30 j": 171.43
+      "TCGplayer holofoil (converti)": 130.0821852,
+      "Cardmarket moyenne 7 j": 154.81,
+      "Cardmarket tendance": 152.54,
+      "Cardmarket moyenne 30 j": 165.32
     },
     "me05-115": {
-      "TCGplayer holofoil (converti)": 25.0850929,
-      "Cardmarket moyenne 7 j": 25.54,
-      "Cardmarket tendance": 25.75,
-      "Cardmarket moyenne 30 j": 24.09
+      "TCGplayer holofoil (converti)": 25.887513300000002,
+      "Cardmarket moyenne 7 j": 24.71,
+      "Cardmarket tendance": 24.48,
+      "Cardmarket moyenne 30 j": 25.25
     },
     "30th-85": {
-      "Cardmarket moyenne 7 j": 23.9,
-      "Cardmarket tendance": 22.94,
-      "Cardmarket moyenne 30 j": 24.77
+      "Cardmarket moyenne 7 j": 24.59,
+      "Cardmarket tendance": 23.93,
+      "Cardmarket moyenne 30 j": 24.35
+    },
+    "me06-111": {
+      "TCGplayer holofoil (converti)": 13.406200499999999,
+      "Cardmarket moyenne 7 j": 17.01,
+      "Cardmarket tendance": 17.3,
+      "Cardmarket moyenne 30 j": 17.35
     }
   },
   "targets": {
@@ -57,6 +63,7 @@
     "30th-152": "717605",
     "me05-116": "704873",
     "me05-115": "704872",
-    "30th-85": "716196"
+    "30th-85": "716196",
+    "me06-111": "726563"
   }
 }
